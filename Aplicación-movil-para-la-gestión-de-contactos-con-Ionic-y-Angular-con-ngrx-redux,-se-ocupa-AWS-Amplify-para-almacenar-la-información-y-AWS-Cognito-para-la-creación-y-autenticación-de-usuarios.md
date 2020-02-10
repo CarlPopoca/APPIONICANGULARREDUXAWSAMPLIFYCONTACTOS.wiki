@@ -1,0 +1,1 @@
+Aprendera a crear la aplicación con las tecnologías que se mencionan
